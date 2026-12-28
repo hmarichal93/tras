@@ -240,7 +240,13 @@
             <p style="margin-top: 25px; font-size: 1.1rem; max-width: 700px; margin-left: auto; margin-right: auto;">
                 Professional dendrochronology software integrating state-of-the-art computer vision and deep learning methods for automatic tree ring detection and measurement
             </p>
+            <p style="margin-top: 15px; font-size: 1rem; opacity: 0.95;">
+                Published in <a href="https://doi.org/10.1093/forestry/cpag046" target="_blank" rel="noopener" style="color: inherit; text-decoration: underline;"><em>Forestry: An International Journal of Forest Research</em>, 99(4), cpag046 (2026)</a>
+            </p>
             <div class="badges">
+                <a href="https://doi.org/10.1093/forestry/cpag046" target="_blank" rel="noopener">
+                    <img src="https://img.shields.io/badge/DOI-10.1093%2Fforestry%2Fcpag046-blue.svg" alt="DOI">
+                </a>
                 <a href="https://github.com/hmarichal93/tras/releases/latest" target="_blank" id="release-link">
                     <img src="https://img.shields.io/github/v/release/hmarichal93/tras?color=green&label=Release" alt="Release">
                 </a>
@@ -499,11 +505,34 @@ cd ../../..  # Return to tras-2.0.4 directory</div>
         <div class="container">
             <h2 class="section-title">Citations</h2>
             <p class="section-subtitle">
-                If you use TRAS in your research, please cite the relevant papers:
+                If you use TRAS in your research, please cite the TRAS paper, along with the papers for the detection methods you use:
             </p>
 
             <div style="max-width: 900px; margin: 0 auto;">
-                <h3 style="color: #2d5016; margin-bottom: 20px;">📘 Automatic Pith Detection (APD)</h3>
+                <h3 style="color: #2d5016; margin-bottom: 20px;">📘 TRAS Software</h3>
+                <div class="citation-box">
+@article{tras,
+  author    = {Marichal, Henry and Passarella, Diego and Randall, Gregory},
+  title     = {{TRAS}: an interactive software for tracing tree ring cross sections},
+  journal   = {Forestry: An International Journal of Forest Research},
+  volume    = {99},
+  number    = {4},
+  pages     = {cpag046},
+  year      = {2026},
+  doi       = {10.1093/forestry/cpag046},
+  url       = {https://doi.org/10.1093/forestry/cpag046}
+}
+                </div>
+                <p style="text-align: center;">
+                    <a href="https://doi.org/10.1093/forestry/cpag046" target="_blank" class="pub-link">
+                        <i class="fas fa-external-link-alt"></i> View Paper
+                    </a>
+                    <a href="https://arxiv.org/abs/2605.08025" target="_blank" class="pub-link" style="margin-left: 20px;">
+                        <i class="fas fa-file-alt"></i> arXiv Paper
+                    </a>
+                </p>
+
+                <h3 style="color: #2d5016; margin-top: 40px; margin-bottom: 20px;">📘 Automatic Pith Detection (APD)</h3>
                 <div class="citation-box">
 @inproceedings{apd,
   isbn = {978-3-031-78447-7},
