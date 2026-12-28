@@ -8,12 +8,13 @@
 
 **Professional dendrochronology software for automatic tree ring detection and measurement**
 
-*Accepted as a Software Article at Forestry: An International Journal of Forest Research*
+*Published in [Forestry: An International Journal of Forest Research, 99(4), cpag046 (2026)](https://doi.org/10.1093/forestry/cpag046)*
 
 [![Release](https://img.shields.io/github/v/release/hmarichal93/tras?color=green&label=Release)](https://github.com/hmarichal93/tras/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/hmarichal93/tras/total?color=blue&label=Downloads)](https://github.com/hmarichal93/tras/releases)
 [![License](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![Python](https://img.shields.io/badge/Python-3.9%2B-blue)](https://www.python.org)
+[![DOI](https://img.shields.io/badge/DOI-10.1093%2Fforestry%2Fcpag046-blue.svg)](https://doi.org/10.1093/forestry/cpag046)
 [![arXiv](https://img.shields.io/badge/arXiv-2605.08025-b31b1b.svg)](https://arxiv.org/abs/2605.08025)
 
 [Overview](#-overview) • [Features](#-key-features) • [Installation](#-installation) • [Quick Start](#-quick-start) • [Workflow](#-workflow) • [Citations](#-citations)
@@ -304,10 +305,28 @@ See [`pyproject.toml`](pyproject.toml) for the complete dependency list.
 
 ## 📚 Citations
 
-If you use TRAS in your research, please cite the relevant papers below.
+If you use TRAS in your research, please cite the TRAS paper:
+
+> Marichal, H., Passarella, D., & Randall, G. (2026). TRAS: an interactive software for tracing tree ring cross sections. *Forestry: An International Journal of Forest Research*, 99(4), cpag046. https://doi.org/10.1093/forestry/cpag046
+
+```bibtex
+@article{tras,
+  author    = {Marichal, Henry and Passarella, Diego and Randall, Gregory},
+  title     = {{TRAS}: an interactive software for tracing tree ring cross sections},
+  journal   = {Forestry: An International Journal of Forest Research},
+  volume    = {99},
+  number    = {4},
+  pages     = {cpag046},
+  year      = {2026},
+  doi       = {10.1093/forestry/cpag046},
+  url       = {https://doi.org/10.1093/forestry/cpag046}
+}
+```
+
+Please also cite the papers for the dataset and detection methods you use:
 
 <details>
-<summary><b>📖 BibTeX entries</b></summary>
+<summary><b>📖 BibTeX entries for the dataset and methods</b></summary>
 
 <br/>
 
